@@ -46,7 +46,7 @@ void dfs(int node,int colour){
     vis[node]=colour;
     for(auto v:g[node]){
         if(!vis[v]){
-            dfs(v,1^2^colour);
+            dfs(v,1^2^colour); // alternative color
         }else{
             if(vis[v]==vis[node]){
                 is_bip=false;
